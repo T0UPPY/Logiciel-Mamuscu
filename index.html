@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b0d10">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Ma Muscu">
+  <link rel="apple-touch-icon" href="icon-180.png">
+  <link rel="icon" href="icon.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="style.css">
+  <title>Ma Muscu</title>
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand"><span class="logo"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5v11M17.5 6.5v11M3.5 9v6M20.5 9v6M6.5 12h11"/></svg></span><div><b>Ma Muscu</b><small>Séances &amp; progrès</small></div></div>
+      <nav class="side-nav" id="side-nav"></nav>
+      <nav class="side-nav bottom" id="side-nav-b"></nav>
+      <div id="side-extra" style="display:contents"></div>
+      <div class="sync-status" id="sync-status"></div>
+    </aside>
+    <main class="content" id="main"></main>
+    <nav class="tabbar" id="tabbar"></nav>
+  </div>
+  <script>
+    window.addEventListener("error", e => {
+      const m = document.getElementById("main"); if (!m || m.dataset.ok) return;
+      m.innerHTML = '<div class="card"><h2>Ma Muscu n\'a pas pu démarrer</h2><p class="muted">Envoie ce message à Claude :</p><pre style="white-space:pre-wrap;font-size:12.5px">' + String(e.message + "\n" + (e.filename || "") + ":" + (e.lineno || "")).replace(/</g, "&lt;") + '</pre></div>';
+    });
+  </script>
+  <script src="data.js"></script>
+  <script src="parse.js"></script>
+  <script src="store.js"></script>
+  <script src="charts.js"></script>
+  <script src="foods.js"></script>
+  <script src="nutrition.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
