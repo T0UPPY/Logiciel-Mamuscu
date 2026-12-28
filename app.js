@@ -1127,7 +1127,7 @@ function vReglages() {
     <label class="field">Thème<select data-act-change="theme"><option value="dark" ${(r.theme || "dark") === "dark" ? "selected" : ""}>Sombre</option><option value="light" ${r.theme === "light" ? "selected" : ""}>Clair</option><option value="auto" ${r.theme === "auto" ? "selected" : ""}>Comme l'appareil</option></select></label></div></div>
   <div class="card"><div class="card-head"><h2>Sauvegarde</h2></div><p class="muted">Exporte toutes tes données dans un fichier, ou fusionne un fichier exporté.</p>
     <div class="btn-row"><button class="btn" data-act="export">Exporter (.json)</button><label class="btn">Fusionner un fichier…<input type="file" accept=".json,application/json" id="json-file" hidden></label></div></div>
-  <p class="muted small">Ma Muscu 2.2 · ${Object.values(D.seances).filter(s => !s.suppr).length} séances · ${exoList().length} exercices</p>`;
+  <p class="muted small">Ma Muscu 2.3 · ${Object.values(D.seances).filter(s => !s.suppr).length} séances · ${exoList().length} exercices</p>`;
 }
 const ACCENTS = [["#ff7a3d", "Orange"], ["#ff5470", "Framboise"], ["#3d8bff", "Bleu"], ["#8b5cf6", "Violet"], ["#22c3e6", "Cyan"], ["#f5b638", "Jaune"]];
 function applyTheme() {

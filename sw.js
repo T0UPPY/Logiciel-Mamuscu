@@ -1,5 +1,5 @@
 /* Ma Muscu — fonctionne hors ligne : l'appli est gardée en cache, les données en local. */
-const VERSION = "muscu-2.2.1-mxwftmj7";
+const VERSION = "muscu-2.3.0-my71zrde";
 const FILES = ["./", "index.html", "style.css", "data.js", "parse.js", "store.js", "charts.js", "foods.js", "nutrition.js", "app.js", "manifest.webmanifest", "icon.png", "icon-180.png", "icon-192.png", "icon-512.png",
   "fonts/montserrat-latin-wght-normal.woff2", "fonts/montserrat-latin-ext-wght-normal.woff2", "fonts/public-sans-latin-wght-normal.woff2", "fonts/public-sans-latin-ext-wght-normal.woff2"];
 self.addEventListener("install", e => { e.waitUntil(caches.open(VERSION).then(c => c.addAll(FILES)).then(() => self.skipWaiting())); });
